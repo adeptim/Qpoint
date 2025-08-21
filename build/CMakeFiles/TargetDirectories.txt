@@ -1,0 +1,3 @@
+C:/Users/volde/Desktop/Qpoint/build/CMakeFiles/snake_cpp.dir
+C:/Users/volde/Desktop/Qpoint/build/CMakeFiles/edit_cache.dir
+C:/Users/volde/Desktop/Qpoint/build/CMakeFiles/rebuild_cache.dir

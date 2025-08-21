@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/volde/Desktop/Qpoint/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/snake_cpp.dir/includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\snake_cpp.dir\\main.cpp.obj -c C:\\Users\\volde\\Desktop\\Qpoint\\main.cpp",
+  "file": "C:/Users/volde/Desktop/Qpoint/main.cpp",
+  "output": "CMakeFiles/snake_cpp.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/volde/Desktop/Qpoint/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -DWINVER=0x0A00 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN32_WINNT=0x0A00 -D_WIN64 @CMakeFiles/snake_cpp.dir/includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\snake_cpp.dir\\src\\snake.cpp.obj -c C:\\Users\\volde\\Desktop\\Qpoint\\src\\snake.cpp",
+  "file": "C:/Users/volde/Desktop/Qpoint/src/snake.cpp",
+  "output": "CMakeFiles/snake_cpp.dir/src/snake.cpp.obj"
+}
+]
