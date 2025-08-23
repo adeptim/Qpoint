@@ -195,7 +195,7 @@ void Snake::checkCollision()
     if (m < 0) {
         inGame = false;
     }
-     for (int z =1; z< dote; z++) {
+     for (int z =1; z< dote-1; z++) {
              
         if (body.at(z)==body.first())
          {
@@ -232,7 +232,7 @@ int ret = msgBox.exec();
 void Snake::restartGame()
 {
 body.clear();
-
+dote=3;
   body.append(QPoint(70, 50));
    body.append(QPoint(60, 50));
    body.append(QPoint(50, 50));
